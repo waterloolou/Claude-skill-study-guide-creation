@@ -1,0 +1,20 @@
+{
+  "name": "study-by-subject",
+  "displayName": "Study By Subject",
+  "version": "1.0.0",
+  "description": "Builds a different kind of interactive study guide for each subject and situation. Gets simpler when a student is confused, then climbs back up to test level.",
+  "author": {
+    "name": "waterloolou",
+    "url": "https://github.com/waterloolou"
+  },
+  "homepage": "https://github.com/waterloolou/Claude-skill-study-guide-creation",
+  "repository": "https://github.com/waterloolou/Claude-skill-study-guide-creation",
+  "license": "MIT",
+  "keywords": [
+    "study",
+    "education",
+    "flashcards",
+    "exam",
+    "tutor"
+  ]
+}
