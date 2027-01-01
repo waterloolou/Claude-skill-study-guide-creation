@@ -24,7 +24,7 @@ If you are lost, it explains the idea another way and makes it simpler until it 
 | Art, music, theatre | Notice first, name it second |
 | Licences, safety, shop class | What would you do, and in what order |
 
-Each unit gets a **centerpiece**: a model of its most important topic, in 3D when that makes sense, in any subject. Guides also get **show-it labs**, where you plot the graph or build the molecule and the page checks each part.
+Each unit gets a **centerpiece**: a model of its most important topic, in 3D when that makes sense, in any subject. Guides also get **show-it labs**, where you plot the graph or build the molecule and the page checks each part. For real things with an inside, like a heart or a volcano, the model is a **cutaway**: open it, follow what happens step by step, then name the parts from memory.
 
 ## Each situation does too
 

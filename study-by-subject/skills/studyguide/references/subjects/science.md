@@ -14,7 +14,7 @@ The unit's most important topic gets the centerpiece model, in 3D whenever that 
 **For calculation units,** use stations as in `math.md`, or a workbook with typed answers to every kind of question. Grade value, units, sign or direction, and significant figures separately: "Right size, but no direction. Put a minus sign or say down." Add "Is this possible? Explain" questions, with a model answer to compare.
 
 ## Physics
-Models: throw or roll with adjustable speed, angle and mass; arrows for forces; energy bars that always add up; circuits where brightness follows current; waves with changeable length and height.
+Models: throw or roll with adjustable speed, angle and mass; arrows for forces; energy bars that always add up; circuits where brightness follows current; a motor, generator or engine cut open; waves with changeable length and height.
 Test the idea and the calculation separately. Many students can use the formula and still think heavy things fall faster. Units on every answer.
 Activity: **Free-body practice.** Pick the forces that act, then their direction, then which is larger.
 Slips: speed and acceleration mixed up; forgetting to square; no direction; wrong units; a "force of motion" that is not there.
@@ -26,12 +26,12 @@ Activity: **Balance it** with pictures beside numbers. **Name it, write it,** bo
 Slips: changing small numbers to balance; charges ignored in formulas; atoms, molecules and moles mixed up; significant figures.
 
 ## Biology
-Models: a cell or organ to explore by job, not only by name; a process to step through (cell division, photosynthesis, making a protein) where the student puts stages in order; crosses with real chances; a population that changes over generations.
+Models: a cell, organ or joint cut open to explore by job, not only by name (see Cutaways in `../labs.md`); a process to step through (cell division, photosynthesis, making a protein) where the student puts stages in order; crosses with real chances; a population that changes over generations.
 Activity: **What if it breaks?** Remove one part and predict what goes wrong. **Label from memory,** then check.
 Slips: names without function; steps out of order; "organisms adapt because they want to"; mixing up similar words.
 
 ## Earth and space
-Models: layers and plates that move; sun, earth and moon to turn for seasons and phases; the water or carbon cycle where a change in one place shows up in another.
+Models: the earth or a volcano cut open (see Cutaways in `../labs.md`); layers and plates that move; sun, earth and moon to turn for seasons and phases; the water or carbon cycle where a change in one place shows up in another.
 Slips: seasons blamed on distance; phases blamed on earth's shadow.
 
 ## Labs and data

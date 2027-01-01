@@ -22,6 +22,7 @@ Find what in the topic can be **seen, moved or built,** then make that the model
 | Unit | Most important topic | Model |
 |---|---|---|
 | Molecule shapes | lone pairs push bonds | build a molecule, turn it, watch the angles change |
+| The heart | blood passes through twice | a cutaway heart; open it, follow one drop, then shut a valve and see what backs up |
 | Forces | net force decides the motion | a box with force arrows to pull on, in any direction |
 | Quadratics | the same curve in every form | a solid parabola; change a number, and the vertex and roots move |
 | Causes of the First World War | alliances spread one fight | a raised map of Europe; declare one war and watch the promises pull others in |
@@ -46,6 +47,33 @@ How to build one:
 - Say what is not to scale or not real: "Electrons are not dots on a path"
 - Simple shapes can be drawn on a canvas with no library, sorted back to front. If a 3D library is needed, put it inside the page, since shared pages may block outside files. Show a flat drawing if 3D cannot start
 - End with a question that needs the model: "Turn it until two atoms line up. What angle are you looking from?"
+
+## Cutaways: when the topic is a real thing with an inside
+
+Use one for an organ, a joint, a cell, a tooth, a volcano, the layers of the earth, an engine, a motor or a battery. It can be the centerpiece. An idea such as pressure or inflation has no inside, so show it at work in a real object or use another model.
+
+**Plan it before drawing:**
+1. Pick one real, named thing: "a human left eye", not "an eye-like shape".
+2. Write its story in 4 to 6 steps: what comes in, what happens to it, what leaves, what moves what. Each step follows from the one before.
+3. Choose the 8 to 12 parts that tell that story and are on the test. Leave the rest out and say so.
+4. Find a real section drawing in the class material or a trusted source. Note the shape, the order of the layers, what touches what, and which way things flow. Learn from it, do not copy the artwork.
+
+**Build it:**
+- An **Open it** slider from whole to cut open. Cut on one flat plane, so the outline stays recognisable
+- **Steps** with Back and Next. Each has one plain sentence, lights up its parts, fades the rest and moves in close
+- Show what flows, with arrows in the true direction. If it beats, bends, breathes or pumps, let the student do it by hand with named stops, such as Straight, Half, Bent
+- Everything is held by something. Nothing floats, and a hollow part looks hollow
+- **A label says what the part does:** "Iris. Opens and closes to let in more or less light." Name it in 1 to 3 words, then give the job. Never repeat the name as the job
+- Say what it does first, then give the test word: "This flap stops blood flowing back. It is called a valve"
+- Compare with something familiar before giving a number. Keep any number the test asks for
+- One line under the model says what is left out, enlarged or recolored: "Blood low in oxygen is drawn blue. Real blood is always red."
+
+**Then make the student use it,** since a cutaway that is only looked at teaches little:
+- **Hide labels:** name each part, then give its job
+- **Put the steps in order** from memory
+- **What if this stops working?** Turn one part off. The student predicts first, then watches
+
+**Extra pictures, only when they help:** one thing in 2 to 4 states when something changes over time, or 2 to 4 kinds side by side to compare. Only one thing differs from picture to picture, and each caption says what.
 
 ## Show-it labs
 
@@ -85,4 +113,6 @@ Freehand sketches are for practice only. Let the student draw, then lay the righ
 - [ ] The generator's own answer is accepted when placed by hand
 - [ ] A correct answer given another way is accepted
 - [ ] Each usual mistake gives its own message
+- [ ] A cutaway was compared with a real section drawing: outline, sizes, layer order, hollow or solid, what touches what, direction of flow
+- [ ] With labels hidden, a stranger could still tell what the cutaway is
 - [ ] The 3D model turns by touch, mouse and keys, and does not trap scrolling

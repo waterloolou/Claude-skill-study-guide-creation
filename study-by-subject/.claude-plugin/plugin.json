@@ -1,7 +1,7 @@
 {
   "name": "study-by-subject",
   "displayName": "Study By Subject",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Builds a different kind of interactive study guide for each subject and situation. Gets simpler when a student is confused, then climbs back up to test level.",
   "author": {
     "name": "waterloolou",
